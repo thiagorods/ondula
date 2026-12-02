@@ -1,9 +1,3 @@
-"""REGRAS DE VARIABILIDADE — use este arquivo na explicação da oficina.
-
-A composição original pertence ao aluno; estas funções escolhem como ela muda.
-"""
-
-
 # 1. MUDANÇA DE ESCALA
 
 def selecionar_modo(tensao, indice_compasso, modos):

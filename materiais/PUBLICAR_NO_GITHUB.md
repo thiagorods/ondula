@@ -8,7 +8,7 @@
 git init
 git branch -M main
 git add .
-git commit -m "Preparar Ondula para oficina"
+git commit -m "Oficina Valetech"
 git remote add origin https://github.com/thiagorods/ondula.git
 git push -u origin main
 ```
