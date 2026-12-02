@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1600" height="900" viewBox="0 0 1600 900">
+<defs>
+  <filter id="shadow"><feDropShadow dx="0" dy="6" stdDeviation="10" flood-color="#203044" flood-opacity="0.12"/></filter>
+  <marker id="arr" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 z" fill="#0f766e"/></marker>
+  <marker id="arr2" markerWidth="12" markerHeight="12" refX="9" refY="6" orient="auto"><path d="M 0 0 L 12 6 L 0 12 z" fill="#65758b"/></marker>
+</defs>
+<rect width="1600" height="900" fill="#f8fafc" />
+<text x="100" y="132" font-family="DejaVu Sans, sans-serif" font-weight="700" font-size="64" fill="#17283c">Como a Ondula funciona</text>
+<text x="100" y="185" font-family="DejaVu Sans, sans-serif" font-size="26" fill="#5b6c82">O aluno compõe. O motor transforma. O jogo fornece a tensão.</text>
+
+<rect x="90" y="280" rx="26" width="415" height="295" fill="#ffffff" stroke="#d4e2e9" stroke-width="2" filter="url(#shadow)"/>
+<rect x="90" y="280" rx="26" width="415" height="18" fill="#0d9488"/>
+<text x="125" y="363" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#173747">1  Trilha do aluno</text>
+<text x="125" y="404" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#0d9488">aluno/trilha_aluno.py</text>
+<text x="125" y="467" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">Melodia</text>
+<text x="125" y="507" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">Acordes</text>
+<text x="125" y="547" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">Escalas e timbres</text>
+
+<rect x="592" y="280" rx="26" width="420" height="295" fill="#ffffff" stroke="#d4e2e9" stroke-width="2" filter="url(#shadow)"/>
+<rect x="592" y="280" rx="26" width="420" height="18" fill="#2563eb"/>
+<text x="627" y="363" font-family="DejaVu Sans, sans-serif" font-size="34" font-weight="700" fill="#173747">2  Motor musical</text>
+<text x="627" y="404" font-family="DejaVu Sans, sans-serif" font-size="22" fill="#2563eb">motor_musical/</text>
+<text x="627" y="467" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">Interpreta a composição</text>
+<text x="627" y="507" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">Adapta ritmo e modo</text>
+<text x="627" y="547" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">Produz eventos MIDI</text>
+
+<rect x="1100" y="280" rx="26" width="405" height="295" fill="#ffffff" stroke="#d4e2e9" stroke-width="2" filter="url(#shadow)"/>
+<rect x="1100" y="280" rx="26" width="405" height="18" fill="#8b5cf6"/>
+<text x="1135" y="363" font-family="DejaVu Sans, sans-serif" font-size="41" font-weight="700" fill="#173747">3  Jogo</text>
+<text x="1135" y="404" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#8b5cf6">jogo/aplicativo.py</text>
+<text x="1135" y="467" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">Personagem e inimigos</text>
+<text x="1135" y="507" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">Calcula a tensão</text>
+<text x="1135" y="547" font-family="DejaVu Sans, sans-serif" font-size="25" fill="#31465b">0 a 100</text>
+
+<path d="M 509 415 H 583" fill="none" stroke="#0f766e" stroke-width="7" marker-end="url(#arr)"/>
+
+<path d="M 1017 415 H 1090" fill="none" stroke="#0f766e" stroke-width="7" marker-end="url(#arr)"/>
+
+
+<path d="M 1300 603 V 693 Q 1300 714 1274 714 H 830 Q 804 714 804 690 V 597" fill="none" stroke="#64748b" stroke-width="6" marker-end="url(#arr2)"/>
+<rect x="913" y="676" rx="17" width="280" height="67" fill="#e2e8f0"/>
+<text x="1053" y="718" font-family="DejaVu Sans, sans-serif" font-size="24" font-weight="700" text-anchor="middle" fill="#334155">Tensão do jogo</text>
+
+<text x="800" y="829" text-anchor="middle" font-family="DejaVu Sans, sans-serif" font-size="23" fill="#607086">O aluno não precisa editar o motor ou o jogo para personalizar sua trilha.</text>
+</svg>

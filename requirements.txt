@@ -1,0 +1,6 @@
+# Python 3.11 no Windows. Um único pygame (não instalar pygame-ce junto).
+musicpy==7.16
+pygame==2.6.1
+mido>=1.3,<2
+numpy>=1.26,<3
+sounddevice>=0.5,<1
