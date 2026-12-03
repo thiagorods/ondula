@@ -3,8 +3,6 @@
 Oficina prática de teoria musical e programação. Você cria **melodia**, **progressão harmônica** e **escalas**; o motor musical adapta sua composição conforme a tensão do jogo.
 
 > **Aluno:** comece em [`aluno/GUIA_DO_ALUNO.md`](aluno/GUIA_DO_ALUNO.md) e edite apenas [`aluno/trilha_aluno.py`](aluno/trilha_aluno.py).
->
-> **Instrutor:** veja [`materiais/ROTEIRO_INSTRUTOR.md`](materiais/ROTEIRO_INSTRUTOR.md).
 
 ## Início rápido (Windows, Python 3.11)
 
